@@ -1,0 +1,63 @@
+{
+  "source": "pdf-content.pdf",
+  "placeholderImage": "https://placehold.co/800x500/e8eef7/526477.png?text=Image+placeholder",
+  "profile": {
+    "ar": "براء ملائكة، صانع محتوى إنساني ومصور ومحرر فيديو، من مواليد حماة، سوريا عام 1991. يوثق القصص والمبادرات المجتمعية بأسلوب بصري مؤثر، ويسعى لتحويل المشاهدات والتفاعل إلى أثر حقيقي.",
+    "en": "Baraa Malaika is a humanitarian content creator, photographer and video editor, born in Hama, Syria in 1991. He documents community stories and initiatives through visual storytelling, seeking to turn views and engagement into real impact."
+  },
+  "series": [
+    {
+      "ar": "تكسي الخير: قصص سائقي التكسي ومعاناتهم، ومفاجأتهم بمساعدة في نهاية الرحلة.",
+      "en": "Taxi of Goodness: taxi drivers share their stories and challenges and receive a surprise gift of support at the end of the journey.",
+      "urls": ["https://www.instagram.com/reel/DMyIcboxJvS/", "https://www.instagram.com/reel/DM0lvDmx1v5/", "https://www.instagram.com/reel/DM5risbxJEf/"]
+    },
+    {
+      "ar": "سلسلة رمضان: لقاء الناس ومشاركة قصصهم ومفاجأتهم بمساعدات إنسانية.",
+      "en": "Ramadan series: meeting people, sharing their stories and surprising them with humanitarian assistance.",
+      "urls": ["https://www.instagram.com/reel/DU8OrMFkbea/", "https://www.instagram.com/reel/DU-7y22Efd1/", "https://www.instagram.com/reel/DVBlLNNkayz/"]
+    },
+    {
+      "ar": "الخير باقي",
+      "en": "Goodness Continues",
+      "urls": ["https://www.instagram.com/reel/DWR2Q7fkXq3/", "https://www.instagram.com/reel/DWXBUUREb1-/", "https://www.instagram.com/reel/DWedf1ckRAA/"]
+    },
+    {
+      "ar": "لعيونك يا حلب: حملة للتوعية وتشجيع أهالي حلب على التبرع بالدم وإنقاذ الأرواح.",
+      "en": "For Your Eyes, Aleppo: a campaign raising awareness and encouraging people in Aleppo to donate blood and save lives.",
+      "urls": ["https://www.instagram.com/reel/DQKeK6FER3j/", "https://www.instagram.com/reel/DQeibmOkc2j/"]
+    },
+    {
+      "ar": "سلسلة توعية حول القيادة الآمنة والنظافة وأنظمة القيادة.",
+      "en": "An awareness series about safe driving, cleanliness and traffic rules.",
+      "urls": ["https://www.instagram.com/reel/DWj7gRfEesl/", "https://www.instagram.com/reel/DWwm3HEESlz/", "https://www.instagram.com/reel/DW1bZSekVI0/"]
+    }
+  ],
+  "collaborations": [
+    {"ar": "منصة TR99", "en": "TR99 Media", "urls": ["https://www.instagram.com/reel/DIZfiUEtjyA/", "https://www.instagram.com/p/DGGeC4_sQA0/"]},
+    {"ar": "مؤسسة زيد بن ثابت الأهلية", "en": "Zaid Bin Thabet Foundation", "urls": ["https://www.instagram.com/p/DPt-e1UEdWZ/", "https://www.instagram.com/p/DWoG8cfEWHk/"]},
+    {"ar": "مؤسسة بسمة أمل", "en": "Basmat Amal Foundation", "urls": ["https://www.instagram.com/p/DMGVmoYRlL7/", "https://www.instagram.com/p/DJR8QqaMv87/"]},
+    {"ar": "جمعية بتيل", "en": "Bateel Association", "urls": ["https://www.instagram.com/p/DZKwQ5apKKZ/", "https://www.instagram.com/p/DZVHkU8RZWi/"]},
+    {"ar": "المساواة والتمكين", "en": "Equity and Empowerment", "urls": ["https://www.instagram.com/p/DGgO_ZXMqsl/"]},
+    {"ar": "مؤسسة تكية في مصر", "en": "Tekeya Foundation in Egypt", "urls": ["https://www.instagram.com/reel/DS5iCLqiTwz/"]},
+    {"ar": "تكية أم علي في الأردن", "en": "Tkiyet Um Ali in Jordan", "urls": ["https://www.instagram.com/reel/DYuH4K6xc47/"]}
+  ],
+  "regionalInitiatives": [
+    {"ar": "مبادرات إنسانية في مصر", "en": "Humanitarian initiatives in Egypt", "urls": ["https://www.instagram.com/p/DSkUxAADLcf/", "https://www.instagram.com/p/DS0DNlqkaA1/", "https://www.instagram.com/p/DSQGoZpkenB/"]},
+    {"ar": "مبادرات إنسانية في الأردن", "en": "Humanitarian initiatives in Jordan", "urls": ["https://www.instagram.com/p/DYXdkPKxNxz/", "https://www.instagram.com/p/DYRydOAx8sa/", "https://www.instagram.com/p/DYPuXCmRULp/"]}
+  ],
+  "media": [
+    {"ar": "قناة لنا: تغطية مبادرة بكرة أحلى لدعم الأطفال مرضى السرطان في حلب.", "en": "Lana TV: coverage of the Tomorrow Is Better initiative supporting children with cancer in Aleppo.", "url": "https://www.instagram.com/reels/DFV_B65MjJF/"},
+    {"ar": "قناة لنا: تغطية أحد الأعمال والمبادرات الإنسانية.", "en": "Lana TV: coverage of humanitarian work and initiatives.", "url": "https://www.instagram.com/reels/DP4M_0djFuH/"},
+    {"ar": "رؤيا: تغطية مبادرة الوفاء لحلب الشبابية لإعادة إعمار المدينة.", "en": "Roya TV: coverage of Loyalty to Aleppo, a youth initiative to rebuild the city.", "url": "https://www.instagram.com/reels/DJ6efhHIvJ4/"},
+    {"ar": "مقابلة أنا سوريا حول صناعة المحتوى الإنساني وأثر الكلمة والصورة.", "en": "Ana Syria interview on humanitarian content and the power of words and images.", "url": "https://youtu.be/A6x6D1TlskE?si=oZNMqx9dZJCyifAE"}
+  ],
+  "recognition": [
+    {"ar": "شهادة تقدير للمساهمة في مبادرة حياة سوريا للتبرع بالدم في حلب.", "en": "Certificate of appreciation for contributing to the Hayat Syria blood donation initiative in Aleppo."},
+    {"ar": "درع يوتيوب الفضي لتجاوز 100 ألف مشترك.", "en": "YouTube Silver Creator Award for passing 100,000 subscribers."}
+  ],
+  "reportedViews": {
+    "instagram": [{"views": "15M", "url": "https://www.instagram.com/reel/DMnnV8ARuKg/"}, {"views": "1.3M", "url": "https://www.instagram.com/reel/DQb1hgXkRMQ/"}, {"views": "4.3K", "url": "https://www.instagram.com/reel/DPzFGb2kcEW/"}],
+    "facebook": [{"views": "1.3M", "url": "https://www.facebook.com/share/v/1BnoCGsD22/"}, {"views": "2.3M", "url": "https://www.facebook.com/share/v/1YPeu173SB/"}, {"views": "2.3M", "url": "https://www.facebook.com/share/v/1Bf1tDsVCY/"}],
+    "youtube": [{"views": "10K", "url": "https://youtube.com/shorts/d3woOIBXeWo"}, {"views": "9.6K", "url": "https://youtube.com/shorts/l8o7HatxITU"}, {"views": "6.6K", "url": "https://youtube.com/shorts/IdETb_PdGbo"}]
+  }
+}
