@@ -17,8 +17,8 @@ const anchors = ["about", "services", "featured-work", "initiatives", "contact"]
 
 const social = [
   { name: "YouTube", url: "https://youtube.com/@baraamalaika-954", count: "250K+", icon: "/youtube.png" },
-  { name: "Facebook", url: "https://www.facebook.com/profile.php?id=100002298332862", count: "250K+", icon: "/facebook.png" },
-  { name: "Instagram", url: "https://www.instagram.com/baraa_malaika/", count: "162K+", icon: "/instagram.png" },
+  { name: "Facebook", url: "https://www.facebook.com/profile.php?id=100002298332862", count: "~346,700", icon: "/facebook.png" },
+  { name: "Instagram", url: "https://www.instagram.com/baraa_malaika/", count: "~175,000", icon: "/instagram.png" },
 ];
 
 const resumeUrl = "https://docs.google.com/document/d/1w0y7n061RoJt5Gz6qrtVtVSIbWavqpaNOHjdGbxzM08/edit?usp=sharing";
