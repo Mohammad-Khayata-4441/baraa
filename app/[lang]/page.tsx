@@ -221,7 +221,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
 
           <section id="featured-work" className="section shell" aria-labelledby="work-title">
             <CardCarousel heading={<SectionHeading id="work-title" title={t.workTitle} text={t.workText} />}
-              labelId="work-title" direction={direction} labels={labels} interval={6500}>
+              labelId="work-title" direction={direction} labels={labels} interval={3500}>
               {t.works.map((work) => (
                 <li key={work.title}>
                   <a href={work.url} target="_blank" rel="noreferrer" className="work-card" aria-label={`${t.watch}: ${work.title}`}>

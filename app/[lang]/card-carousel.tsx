@@ -19,7 +19,7 @@ export function CardCarousel({
   labelId,
   direction,
   labels,
-  interval = 5500,
+  interval = 3500,
   children,
 }: {
   heading: ReactNode;
@@ -33,7 +33,6 @@ export function CardCarousel({
   const carousel = useRef<HTMLDivElement>(null);
   const progress = useRef<HTMLSpanElement>(null);
   const [playing, setPlaying] = useState(true);
-  const [hovered, setHovered] = useState(false);
   const Previous = direction === "rtl" ? ArrowRight : ArrowLeft;
   const Next = direction === "rtl" ? ArrowLeft : ArrowRight;
 
@@ -51,7 +50,7 @@ export function CardCarousel({
   }, [api]);
 
   useEffect(() => {
-    if (!api || !carousel.current || !playing || hovered) return;
+    if (!api || !carousel.current || !playing) return;
 
     const media = window.matchMedia(reducedMotion);
     let visible = false;
@@ -82,7 +81,7 @@ export function CardCarousel({
       media.removeEventListener("change", reconcile);
       document.removeEventListener("visibilitychange", reconcile);
     };
-  }, [api, hovered, interval, playing]);
+  }, [api, interval, playing]);
 
   function move(forward: boolean) {
     if (!api) return;
@@ -105,10 +104,6 @@ export function CardCarousel({
       role="group"
       aria-roledescription={labels.carousel}
       aria-labelledby={labelId}
-      onPointerEnter={(event) => {
-        if (event.pointerType === "mouse") setHovered(true);
-      }}
-      onPointerLeave={() => setHovered(false)}
       onFocusCapture={(event) => {
         if (event.target instanceof HTMLElement && event.target.matches(":focus-visible")) {
           setPlaying(false);
