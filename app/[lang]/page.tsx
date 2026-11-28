@@ -10,6 +10,7 @@ import audit from "../../content/pdf-audit.json";
 import { CardCarousel } from "./card-carousel";
 import { MobileNav } from "./mobile-nav";
 import { PortfolioMotion } from "./portfolio-motion";
+import { TextGenerateEffect } from "@/components/ui/text-generate-effect";
 
 const icons = [HeartHandshake, Camera, Clapperboard, Video, Users, Megaphone];
 const anchors = ["about", "services", "featured-work", "initiatives", "contact"];
@@ -147,7 +148,7 @@ export default async function Page({ params }: { params: Promise<{ lang: string 
                     </span>
                   ))}
                 </p>
-                <p className="hero-intro">{labels.intro}</p>
+                <TextGenerateEffect className="hero-intro [&_span]:!text-[var(--muted)]" words={labels.intro} />
                 <div className="hero-actions">
                   <a href="#featured-work" className="button button-primary">
                     {t.viewWork}
