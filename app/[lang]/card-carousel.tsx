@@ -68,9 +68,9 @@ export function CardCarousel({
     };
 
     const observer = new IntersectionObserver(([entry]) => {
-      visible = entry.intersectionRatio >= 0.35;
+      visible = entry.isIntersecting;
       reconcile();
-    }, { threshold: 0.35 });
+    });
 
     observer.observe(carousel.current);
     media.addEventListener("change", reconcile);
@@ -87,7 +87,6 @@ export function CardCarousel({
   function move(forward: boolean) {
     if (!api) return;
 
-    setPlaying(false);
     const jump = window.matchMedia(reducedMotion).matches;
     if (forward) {
       if (api.canScrollNext()) api.scrollNext(jump);
@@ -111,8 +110,7 @@ export function CardCarousel({
       }}
       onPointerLeave={() => setHovered(false)}
       onFocusCapture={(event) => {
-        const autoplay = event.target instanceof HTMLElement && event.target.closest(".carousel-autoplay");
-        if (!autoplay || autoplay.matches(":focus-visible")) {
+        if (event.target instanceof HTMLElement && event.target.matches(":focus-visible")) {
           setPlaying(false);
         }
       }}
@@ -144,7 +142,6 @@ export function CardCarousel({
         data-enhanced={api ? "" : undefined}
         ref={viewport}
         tabIndex={api ? undefined : 0}
-        onPointerDown={() => setPlaying(false)}
       >
         <ul className="carousel-track">{children}</ul>
       </div>
